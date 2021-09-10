@@ -1,0 +1,1 @@
+Group 2 met on Thursday through discord to work on SRS Template
