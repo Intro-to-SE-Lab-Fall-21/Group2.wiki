@@ -1,9 +1,3 @@
-# Welcome to the Group2 wiki!
-## Group Members
-* Hayes Gordon, htgordon
-* Cort Blackwell, TheInquisition2
-* Cade Braswell,  TopCurls
-
 ## Meetings
 Met on Wednesday in-person to work on SRS Template
 * Cade completed section 1
