@@ -7,4 +7,4 @@ The system needs to provide a search bar which can be used to find a specific em
 The system needs to provide and add button to which the user can compose a new email. The system should provide an edit feature to which the user can edit his or her emails. The system should provide a send feature to which the user can send an completed email to another user.
 
 # User Story for Adding Attachments to Emails
-The system needs to allow the user to attach files such as documents, pictures, and videos to emails.
+The system needs to allow the user to attach files to emails. This includes documents, pictures, audio files, and video.
