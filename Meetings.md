@@ -19,4 +19,4 @@ Met in person on 9/31/21 to work on Sprint 2 for 1hr & 30 min.
 
 ## Meeting 5
 Met in person on 10/1/21 to work on Sprint 2 for 1hr
-* * Recorded demo and finished to code for the server
+* Recorded demo and finished to code for the server
