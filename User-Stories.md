@@ -1,7 +1,7 @@
  User Stories for Features
 
 # User Story for Logging in to Email Client
-The system needs to provide a system with which to log in to the email client. This must prevent allow users access after inputting the proper username and password while preventing unauthorized access.
+The system needs to provide a system with which to log in to the email client. This must allow users access after inputting the proper username and password while preventing unauthorized access.
 
 # User Story for Searching and Forwarding Emails
 The system needs to provide a search bar which can be used to find a specific email by searching up keywords or phrases. The system should also be able to forward a received email to another user.
