@@ -20,3 +20,15 @@ Met in person on 9/31/21 to work on Sprint 2 for 1hr & 30 min.
 ## Meeting 5
 Met in person on 10/1/21 to work on Sprint 2 for 1hr
 * Recorded demo and finished to code for the server
+
+## Meeting 6
+Met in person on 10/10/21 to work on Sprint 3 for 1hr
+* Assigned roles to each group member and started on username and password login
+
+## Meeting 7
+Met in person on 10/17/21 to work on Sprint 3 for 1hr & 30 min.
+* Starting implementing working functions on client and server side and figuring out how in implement GUI
+
+## Meeting 8
+Met through discord on 10/19/21 to work on Sprint 3 for 5 hrs.
+* Finished creating necessary function for example: searching, sending, forwarding, etc. and finished the implementing the GUI to have working buttons
