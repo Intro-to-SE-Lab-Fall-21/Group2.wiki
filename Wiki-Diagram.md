@@ -1,5 +1,5 @@
 # Class Diagram
-![](![image](https://user-images.githubusercontent.com/89549909/138371364-6acb2fac-0dc2-4c86-84c6-5c254ddc4c99.png))
+![class diagram inproved](https://user-images.githubusercontent.com/89549909/138371554-00ba6bb1-7315-4805-94fa-9baf5964209e.PNG)
 
 # Sequence Diagram
 1. **Sequence Diagram for Logging in to Email Client:**
